@@ -1,0 +1,7 @@
+secrets/*.txt
+!secrets/*.example
+uploads/
+__pycache__/
+*.pyc
+.env
+.DS_Store

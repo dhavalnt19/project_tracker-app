@@ -1,0 +1,7 @@
+secrets/
+uploads/
+__pycache__/
+*.pyc
+.git/
+.gitignore
+*.md
